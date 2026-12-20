@@ -21,7 +21,7 @@ I also firmly believe that if some task or process can be automated, it should b
 
 - 🥇 **2× Gold Medalist**, ICPC Asia Topi Regional (Top 0.1% nation-wide)
 - 🎓 Graduated from **FAST-NUCES Islamabad** in 2023 with **Distinction Cum Laude**
-- 🎙️ Building Frontend, Backend, Databases, CI/CD, Testing Automations and AI Agents that would do all of these task for me
+- 🛠️️ Building Frontend, Backend, Databases, CI/CD, Testing Automations and AI Agents that would do all of these task for me
 
 ## ⚛️ Where I'm headed
 

@@ -17,13 +17,11 @@ I’m a versatile Computer Scientist with a strong foundation in backend develop
 
 I also firmly believe that if some task or process can be automated, it should be automated. I might even automate first and ask questions later.
 
-I’m proud to be a 2× ICPC Asia Topi Regional Gold Medalist (Top 0.1% nation-wide), an achievement that reflects not just technical skill, but resilience, strategy, and a commitment to excellence.
-
 ## 🏆 Highlights
 
-- 🥇 **2× Gold Medalist**, ICPC Asia Topi Regional
+- 🥇 **2× Gold Medalist**, ICPC Asia Topi Regional (Top 0.1% nation-wide)
 - 🎓 Graduated from **FAST-NUCES Islamabad** in 2023 with **Distinction Cum Laude**
-- 🎙️ Building real-time voice AI: WebRTC, streaming speech-to-text and text-to-speech, telephony
+- 🎙️ Building Frontend, Backend, Databases, CI/CD, Testing Automations and AI Agents that would do all of these task for me
 
 ## ⚛️ Where I'm headed
 
@@ -32,12 +30,6 @@ I'm a quantum enthusiast, actively pivoting towards quantum computing.
 ```text
 |me⟩ = α|backend engineer⟩ + β|quantum computer scientist⟩      with |β|² rising every day
 ```
-
-## 🧰 Lately I've been working with
-
-Python · asyncio · WebRTC (aiortc, ICE/TURN) · FastRTC · Docker · Azure Speech · telephony · LLMs
-
----
 
 ### 🐈‍⬛ Meet Mousey
 

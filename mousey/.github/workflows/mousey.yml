@@ -1,0 +1,41 @@
+# Redraws mousey/mousey.svg every night from your commits over the last 100 days.
+# Lives in your profile repository (the one named after your username).
+name: Mousey
+
+on:
+  schedule:
+    # Just after midnight UTC (5:20 AM in Pakistan), so "yesterday" is a whole day.
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/mousey.yml, scripts/mousey.py]
+
+permissions:
+  contents: write
+
+concurrency: mousey
+
+jobs:
+  mousey:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Draw Mousey
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        # Options: --curve linear|sqrt|log, --grown-at 100, --public-only
+        run: python3 scripts/mousey.py "$LOGIN" mousey/mousey.svg
+
+      - name: Commit Mousey if he changed
+        run: |
+          git add mousey/mousey.svg
+          if git diff --cached --quiet; then
+            echo "Mousey is unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "mousey: draw today's Mousey"
+          git push --quiet
